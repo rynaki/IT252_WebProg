@@ -1,0 +1,75 @@
+<!-- Author: Reyna Cristobal
+Assignment: Activity 3 - Fox Theme Portfolio & Blog (WEBPROG252) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cozy Den - Home</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #b75800; color: #632705; min-height: 100vh; display: flex; flex-direction: column; }
+        header { background-color: #ffd995; color: #632705; padding: 18px 40px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { font-size: 1.6rem; font-weight: 700; }
+        nav ul { list-style: none; display: flex; gap: 24px; }
+        nav ul li a { color: #632705; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+        nav ul li a:hover, nav ul li a.active { text-decoration: underline; }
+
+        .divider { margin-bottom: 1px; font-size: 1.2rem; white-space: nowrap; overflow: hidden; text-align: center; color: #632705; }
+        
+        main { max-width: 1100px; margin: 0 auto; padding: 30px 20px; flex: 1; }
+        .hero { display: flex; align-items: center; justify-content: space-between; gap: 40px; background: #ffd995; border: 2px solid #0b0706; border-top: 6px solid #0b0706; border-radius: 12px; padding: 40px; box-shadow: 0 4px 10px rgba(0,0,0,0.15); }
+        .hero-text { flex: 1; }
+        .hero-text h2 { font-size: 2.2rem; color: #0b0706; margin-bottom: 12px; }
+        .hero-text p { font-size: 1.05rem; line-height: 1.6; color: #632705; margin-bottom: 20px; }
+        
+        .btn { display: inline-block; background-color: #0b0706; color: #ffd995; padding: 10px 20px; border-radius: 6px; text-decoration: none; font-weight: 700; transition: opacity 0.2s; }
+        .btn:hover { opacity: 0.9; }
+        .fox-img { width: 240px; height: auto; border-radius: 12px; cursor: pointer; transition: transform 0.2s; }
+        .fox-img:hover { transform: scale(1.03); }
+
+        @media (max-width: 768px) {
+            header { flex-direction: column; gap: 12px; }
+            .hero { flex-direction: column; text-align: center; }
+        }
+
+        footer { background-color: #0b0706; color: #ffd995; text-align: center; padding: 20px; margin-top: 30px; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🦊 The Cozy Den</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="blogs.html">Articles</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <p class="divider">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</p>
+
+    <main>
+        <section class="hero">
+            <div class="hero-text">
+                <h2>Welcome to My Den!</h2>
+                <p>Step inside a cozy corner dedicated to web programming, IT systems, digital art, and games. Explore my latest articles and project logs.</p>
+                <a href="blogs.html" class="btn">Explore Articles &rarr;</a>
+            </div>
+            <a href="blogs.html">
+                <img src="Fox-cute-face.jpg" alt="Clickable Fox Mascot" class="fox-img">
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Reyna Cristobal. All rights reserved.</p>
+        <p style="margin-top: 4px; font-size: 0.75rem; opacity: 0.85;">Disclaimer: Artwork belongs to original creators (@KaiShiArt) for educational purposes.</p>
+    </footer>
+
+</body>
+</html>

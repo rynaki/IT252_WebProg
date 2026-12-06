@@ -1,0 +1,84 @@
+<!-- Author: Reyna Cristobal
+Assignment: Activity 3 - Fox Theme Portfolio & Blog (WEBPROG252) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cozy Den - Contact</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #b75800; color: #632705; min-height: 100vh; display: flex; flex-direction: column; }
+        header { background-color: #ffd995; color: #632705; padding: 18px 40px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { font-size: 1.6rem; font-weight: 700; }
+        nav ul { list-style: none; display: flex; gap: 24px; }
+        nav ul li a { color: #632705; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+        nav ul li a:hover, nav ul li a.active { text-decoration: underline; }
+
+        .divider { margin-bottom: 1px; font-size: 1.2rem; white-space: nowrap; overflow: hidden; text-align: center; color: #632705; }
+
+        main { max-width: 1100px; margin: 0 auto; padding: 30px 20px; flex: 1; }
+
+        .contact-card { background: #ffd995; border: 2px solid #0b0706; border-top: 6px solid #0b0706; border-radius: 12px; padding: 30px; max-width: 460px; margin: 10px auto 25px auto; box-shadow: 0 4px 10px rgba(0,0,0,0.15); text-align: center; }
+        .contact-card h2 { color: #0b0706; font-size: 1.8rem; margin-bottom: 8px; }
+        .contact-card p { color: #632705; margin-bottom: 20px; font-weight: 500; }
+
+        .contact-item { margin: 14px 0; padding: 12px; background: #0b0706; color: #ffd995; border-radius: 8px; font-size: 0.95rem; word-break: break-all; }
+        .contact-item a { color: #ffd995; text-decoration: underline; }
+
+        @media (max-width: 600px) {
+            header { flex-direction: column; gap: 12px; }
+        }
+
+        footer { background-color: #0b0706; color: #ffd995; text-align: center; padding: 20px; margin-top: 30px; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🦊 The Cozy Den</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blogs.html">Articles</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <p class="divider">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</p>
+
+    <main>
+        <div class="contact-card">
+            <h2>Get In Touch</h2>
+            <p>Feel free to send a message for projects, technical collaborations, or inquiries.</p>
+
+            <div class="contact-item">
+                <strong>Email:</strong> <a href="mailto:rvcristobal@student.apc.edu.ph">rvcristobal@student.apc.edu.ph</a>
+            </div>
+
+            <div class="contact-item">
+                <strong>Location:</strong> Taguig City, Philippines
+            </div>
+
+            <div class="contact-item">
+                <strong>GitHub:</strong> <a href="https://github.com/reynacristobal" target="_blank">github.com/reynacristobal</a>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 10px;">
+            <a href="index.html">
+                <img src="Fox-cute-face.jpg" alt="Return to Landing Page" style="width: 140px; height: auto; border-radius: 12px; cursor: pointer;">
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Reyna Cristobal. All rights reserved.</p>
+        <p style="margin-top: 4px; font-size: 0.75rem; opacity: 0.85;">Disclaimer: Artwork belongs to original creators (@KaiShiArt) for educational purposes.</p>
+    </footer>
+
+</body>
+</html>

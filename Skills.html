@@ -1,0 +1,221 @@
+<!-- Author: Reyna Cristobal
+updated: 11/05/2026
+Class: WEBPROG252 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reyna - Skills</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #b75800;
+            color: #632705;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: #ffd995;
+            color: #632705;
+            padding: 18px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #632705;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 24px;
+        }
+
+        nav ul li a {
+            color: #632705;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: opacity 0.2s;
+        }
+
+        nav ul li a:hover {
+            opacity: 0.8;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 30px 20px;
+            flex: 1;
+        }
+
+        .flex-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        .card {
+            background-color: #ffd995;
+            border-radius: 8px;
+            padding: 24px;
+            flex: 1 1 260px;
+            max-width: 300px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 12px;
+            color: #0b0706;
+        }
+
+        .card p {
+            color: #632705;
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background-color: #0b0706; 
+            color: #ffd995;
+            padding: 4px 10px;
+            border: 1px solid #0b0706;
+            font-size: 0.8rem;
+            text-decoration: none;
+            cursor: url('images-cursor.png'), auto;
+        }
+    </style>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="body" class="myclass">
+
+    <header id="header1">
+        <h1>Reyna Mae Cristobal</h1>
+        <span style="text-align: center; color: #b75800; cursor: default;">⡞⠳⣄⣀⣠⠞⢷ ֹ۪</span>
+        <nav>
+            <ul>
+                <li><a href="Homepage.html">Homepage</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="https://www.linkedin.com/in/reyna-cristobal-8b2197378/" target="_blank">Linkedin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+            <p style=" margin-bottom: 1; font-size: 2.2rem; color: #ffd995"> . ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ . 
+            </p>
+
+<main>
+    <h2 style="text-align: center; margin-bottom: 25px; color: #ffffff;">My Technical Skills</h2>
+
+<div class="flex-grid">
+    
+    <!-- 1. Web Development -->
+    <div class="card">
+        <div>
+            <h3>Web Development</h3>
+            <p style="margin-bottom: 15px;">Building responsive, structured, and styled user interfaces and web layouts.</p>
+        </div>
+        <div>
+            <span class="skill-tag">HTML / CSS</span>
+        </div>
+    </div>
+
+    <!-- 2. Programming Languages -->
+    <div class="card">
+        <div>
+            <h3>Programming Languages</h3>
+            <p style="margin-bottom: 15px;">Object-oriented software development, control structures, algorithms, and scripting.</p>
+        </div>
+        <div>
+            <span class="skill-tag">Java / Python</span>
+        </div>
+    </div>
+
+    <!-- 3. Database & ERP Systems -->
+    <div class="card">
+        <div>
+            <h3>Database &amp; ERP Systems</h3>
+            <p style="margin-bottom: 15px;">Relational database design, query management, normalization, and enterprise software.</p>
+        </div>
+        <div>
+            <span class="skill-tag">SQL / SAP</span>
+        </div>
+    </div>
+
+    <!-- 4. Automation & Hardware -->
+    <div class="card">
+        <div>
+            <h3>Automation &amp; Hardware</h3>
+            <p style="margin-bottom: 15px;">Robotic process automation flow design and microcontroller electronic setups.</p>
+        </div>
+        <div>
+            <span class="skill-tag">Power Automate / Arduino</span>
+        </div>
+    </div>
+
+    <!-- 5. Computer Networking -->
+    <div class="card">
+        <div>
+            <h3>Computer Networking</h3>
+            <p style="margin-bottom: 15px;">Designing network topologies, IPv4 addressing, subnetting, and routing protocols.</p>
+        </div>
+        <div>
+            <span class="skill-tag">Cisco Packet Tracer</span>
+        </div>
+    </div>
+
+    <!-- 6. Creative Arts & Design -->  
+    <div class="card">
+        <div>
+            <h3>Digital &amp; Traditional Art</h3>
+            <p style="margin-bottom: 15px;">Creating digital illustrations, traditional freehand drawings, and visual concepts.</p>
+        </div>
+        <div>
+            <span class="skill-tag">Digital &amp; Traditional Drawing</span>
+        </div>
+    </div>
+
+    <!-- Clickable Fox Image -->
+    <a href="contact.html" style="display: flex; align-items: center;">
+        <img src="fox-bleh.jpg" alt="Go to Contact Page" style="width: 200px; height: auto; border-radius: 12px; cursor: pointer;">
+                    <p style="text-indent: 20px; margin-bottom: 0; font-size: 1.0rem; color: #fffff1">
+                press fox to contact me!   ˚☽˚.⋆   </p>
+    </a>
+
+</div>
+
+</main> 
+
+<footer style="color: #ffd995; text-align: center; padding: 15px; font-size: 0.85rem;">
+    <p>&copy; 2026 RMNV Cristobal. All rights reserved.</p>
+    <p style="margin-top: 6px; font-size: 0.75rem; opacity: 0.85;">
+        Disclaimer: All images and artwork used on this website belong to their respective creators and are used strictly for non-commercial educational purposes.
+    </p>
+</footer>
+
+</body>
+</html>

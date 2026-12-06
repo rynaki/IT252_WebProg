@@ -1,0 +1,87 @@
+<!-- Author: Reyna Cristobal
+Assignment: Activity 3 - Fox Theme Portfolio & Blog (WEBPROG252) -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Cozy Den - About</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #b75800; color: #632705; min-height: 100vh; display: flex; flex-direction: column; }
+        header { background-color: #ffd995; color: #632705; padding: 18px 40px; display: flex; justify-content: space-between; align-items: center; }
+        header h1 { font-size: 1.6rem; font-weight: 700; }
+        nav ul { list-style: none; display: flex; gap: 24px; }
+        nav ul li a { color: #632705; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+        nav ul li a:hover, nav ul li a.active { text-decoration: underline; }
+
+        .divider { margin-bottom: 1px; font-size: 1.2rem; white-space: nowrap; overflow: hidden; text-align: center; color: #632705; }
+
+        main { max-width: 900px; margin: 0 auto; padding: 30px 20px; flex: 1; }
+        .about-card { background: #ffd995; border: 2px solid #0b0706; border-top: 6px solid #0b0706; border-radius: 12px; padding: 30px; box-shadow: 0 4px 10px rgba(0,0,0,0.15); margin-bottom: 25px; }
+        .about-card h2 { font-size: 1.8rem; color: #0b0706; margin-bottom: 12px; }
+        .about-card p { font-size: 1rem; line-height: 1.6; color: #632705; margin-bottom: 14px; }
+
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin-top: 20px; }
+        .stat-box { background: #0b0706; color: #ffd995; padding: 16px; border-radius: 8px; text-align: center; }
+        .stat-box h4 { font-size: 1.1rem; margin-bottom: 4px; }
+
+        @media (max-width: 600px) {
+            header { flex-direction: column; gap: 12px; }
+        }
+
+        footer { background-color: #0b0706; color: #ffd995; text-align: center; padding: 20px; margin-top: 30px; font-size: 0.85rem; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🦊 The Cozy Den</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="blogs.html">Articles</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <p class="divider">. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.. ݁₊ ⊹ . ݁ ⟡ ݁ . ⊹ ₊ ݁.</p>
+
+    <main>
+        <div class="about-card">
+            <h2>About Reyna &amp; The Den</h2>
+            <p>Hello! I'm Reyna Mae Nicole V. Cristobal, a second-year Information Technology student at Asia Pacific College. I love building responsive web applications, working with Linux systems, and creating digital illustrations.</p>
+            <p>This fox-themed website was built for our <strong>WEBPROG IT252</strong> course activity, exploring 2D CSS Grid systems, flexible component structures, and mobile responsiveness.</p>
+
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <h4>Course</h4>
+                    <p>BSIT - APC</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Focus</h4>
+                    <p>Web &amp; SysAdmin</p>
+                </div>
+                <div class="stat-box">
+                    <h4>Aesthetic</h4>
+                    <p>Warm Fox Theme</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="contact.html">
+                <img src="Fox-cute-face.jpg" alt="Clickable Fox Mascot" style="width: 140px; height: auto; border-radius: 12px; cursor: pointer;">
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Reyna Cristobal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

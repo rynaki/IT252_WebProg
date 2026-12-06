@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memento | Login</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(rgba(18, 22, 16, 0.58), rgba(18, 22, 16, 0.68)),
+                  url('Background.jpg') center/cover no-repeat fixed;
+    }
+    .memento-logo {
+      font-family: 'Fredoka', sans-serif;
+      color: #74b3b0;
+      text-shadow: 0 4px 0 #8b3a60, -2px -2px 0 #8b3a60, 2px -2px 0 #8b3a60, -2px 2px 0 #8b3a60, 2px 2px 0 #8b3a60;
+      letter-spacing: 1px;
+    }
+    .field-label {
+      color: #74b3b0;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.85);
+    }
+    .cream-input {
+      background-color: #f3e8d6 !important;
+      color: #6e5f4f !important;
+    }
+    .cream-input:focus {
+      box-shadow: 0 0 0 0.25rem rgba(116, 179, 176, 0.45) !important;
+    }
+    .btn-plum {
+      background-color: #8b3a60;
+      color: #f3e8d6;
+    }
+    .btn-plum:hover {
+      background-color: #742e4f;
+      color: #ffffff;
+    }
+    .btn-cream {
+      background-color: #f3e8d6;
+      color: #9b8b78;
+    }
+    .btn-cream:hover {
+      background-color: #e6d7bf;
+      color: #6e5f4f;
+    }
+    .login-box {
+      max-width: 520px;
+    }
+  </style>
+</head>
+<body class="min-vh-100 d-flex flex-column justify-content-center align-items-center px-3 py-5 text-white">
+
+  <main class="container login-box w-100">
+    <div class="text-center mb-4">
+      <h1 class="memento-logo display-1 fw-bold mb-0">Memento</h1>
+    </div>
+
+    <form action="journal.html" class="d-flex flex-column gap-3">
+      <div>
+        <label for="loginEmail" class="form-label field-label fs-4 fw-bold mb-1 ps-2">Email</label>
+        <input type="email" class="form-control form-control-lg cream-input border-0 rounded-4 px-4 py-3 shadow" id="loginEmail" required>
+      </div>
+
+      <div>
+        <label for="loginPassword" class="form-label field-label fs-4 fw-bold mb-1 ps-2">Password</label>
+        <input type="password" class="form-control form-control-lg cream-input border-0 rounded-4 px-4 py-3 shadow" id="loginPassword" required>
+      </div>
+
+      <p class="small text-light text-opacity-90 lh-sm px-2 mb-1">
+        By clicking log in, or continuing with the other options below, you agree to Memento's
+        <a href="#" class="text-light text-decoration-underline" data-bs-toggle="modal" data-bs-target="#termsModal">Terms of Service</a>
+        and have read the
+        <a href="#" class="text-light text-decoration-underline" data-bs-toggle="modal" data-bs-target="#termsModal">Privacy Policy</a>.
+      </p>
+
+      <div class="text-center mt-2">
+        <button type="submit" class="btn btn-plum btn-lg rounded-pill px-5 py-2 fw-bold shadow">
+          Log in
+        </button>
+      </div>
+    </form>
+
+    <div class="d-flex align-items-center gap-3 my-4 px-2">
+      <hr class="flex-grow-1 border-light border-opacity-50">
+      <span class="small fw-semibold text-light">Or</span>
+      <hr class="flex-grow-1 border-light border-opacity-50">
+    </div>
+
+    <div class="d-flex flex-column gap-3">
+      <a href="journal.html" class="btn btn-cream btn-lg rounded-4 py-3 fw-bold shadow d-flex align-items-center justify-content-center gap-2 text-decoration-none">
+        <i class="bi bi-google"></i>
+        <span>Log in with Google</span>
+      </a>
+
+      <a href="journal.html" class="btn btn-cream btn-lg rounded-4 py-3 fw-bold shadow d-flex align-items-center justify-content-center gap-2 text-decoration-none">
+        <i class="bi bi-facebook"></i>
+        <span>Log in with Facebook</span>
+      </a>
+    </div>
+  </main>
+
+  <div class="modal fade" id="termsModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content rounded-4 border-0 shadow" style="background-color: #fdf3e2; color: #6e5f4f;">
+        <div class="modal-header border-bottom border-secondary border-opacity-25">
+          <h5 class="modal-title fw-bold" style="color: #8b3a60;">Memento Terms & Privacy</h5>
+          <button type="button" class="btn-close shadow-none" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body small lh-lg">
+          Welcome to Memento, a personal journaling, photography portfolio, and creative commission blog.
+        </div>
+        <div class="modal-footer border-top border-secondary border-opacity-25">
+          <button type="button" class="btn btn-plum rounded-pill px-4 fw-semibold" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
