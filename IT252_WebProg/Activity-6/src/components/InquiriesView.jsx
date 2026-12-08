@@ -21,7 +21,7 @@ export default function InquiriesView({ inquiries, onAddInquiry }) {
                 ? username.trim()
                 : `@${username.trim()}`,
             avatar:
-                'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+                'Althea.jpg',
             message: message.trim(),
         });
 
