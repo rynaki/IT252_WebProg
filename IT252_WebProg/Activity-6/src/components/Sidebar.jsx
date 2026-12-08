@@ -7,6 +7,8 @@ export default function Sidebar({
                                     onOpenLogin,
                                     darkMode,
                                     onToggleDarkMode,
+                                    searchQuery,
+                                    setSearchQuery,
                                 }) {
     const [mobileOpen, setMobileOpen] = useState(false);
 
@@ -26,55 +28,86 @@ export default function Sidebar({
 
     return (
         <>
-            {/* Mobile Top Bar */}
-            <div className="flex items-center justify-between border-b border-taupe-border bg-cream px-4 py-3 lg:hidden dark:border-plum-muted/30 dark:bg-[#1f141e]">
-                <button
-                    onClick={() => handleSelect('Journals')}
-                    className="memento-logo text-2xl font-bold"
-                >
-                    Memento
-                </button>
-                <div className="flex items-center gap-2">
+            {/* Mobile Sticky Header + Search Bar Below */}
+            <header className="sticky top-0 z-30 border-b border-taupe-border bg-cream/95 px-4 pt-3 pb-3 backdrop-blur-xs lg:hidden dark:border-plum-muted/30 dark:bg-[#1f141e]/95">
+                <div className="flex items-center justify-between">
                     <button
-                        onClick={onToggleDarkMode}
-                        className="rounded-full border border-taupe-border bg-card-cream px-3 py-1 text-xs font-bold text-plum dark:border-plum-muted/40 dark:bg-[#2d1d2b] dark:text-cream"
+                        onClick={() => handleSelect('Journals')}
+                        className="memento-logo text-2xl font-bold"
                     >
-                        {darkMode ? '☀️' : '🌙'}
+                        Memento
                     </button>
-                    <button
-                        onClick={() => setMobileOpen(!mobileOpen)}
-                        className="rounded-xl bg-plum px-3 py-1.5 text-sm font-bold text-cream"
-                    >
-                        {mobileOpen ? '✕' : '☰'}
-                    </button>
+                    <div className="flex items-center gap-2">
+                        <button
+                            onClick={onToggleDarkMode}
+                            className="rounded-full border border-taupe-border bg-card-cream px-3 py-1 text-xs font-bold text-plum dark:border-plum-muted/40 dark:bg-[#2d1d2b] dark:text-cream"
+                        >
+                            {darkMode ? '☀️' : '🌙'}
+                        </button>
+                        <button
+                            onClick={() => setMobileOpen(true)}
+                            aria-label="Open menu"
+                            className="rounded-xl bg-plum px-3 py-1.5 text-sm font-bold text-cream"
+                        >
+                            ☰
+                        </button>
+                    </div>
                 </div>
-            </div>
 
-            {/* Left Column Sidebar */}
+                {/* Mobile Search Bar Below Header */}
+                <div className="mt-2.5">
+                    <input
+                        type="text"
+                        value={searchQuery}
+                        onChange={(e) => setSearchQuery(e.target.value)}
+                        placeholder="Search mento"
+                        className="w-full rounded-full bg-plum px-4 py-2 text-center text-xs font-semibold text-cream placeholder-cream/75 shadow-xs focus:ring-2 focus:ring-teal focus:outline-none"
+                    />
+                </div>
+            </header>
+
+            {/* Mobile Backdrop Overlay */}
+            {mobileOpen && (
+                <div
+                    onClick={() => setMobileOpen(false)}
+                    className="fixed inset-0 z-40 bg-black/45 backdrop-blur-xs lg:hidden"
+                />
+            )}
+
+            {/* Slide-Out Side Drawer on Mobile, Fixed Left Column on Desktop */}
             <aside
-                className={`${
-                    mobileOpen ? 'flex' : 'hidden'
-                } w-full shrink-0 flex-col border-b border-taupe-border bg-cream p-5 lg:flex lg:min-h-screen lg:w-64 lg:border-r lg:border-b-0 dark:border-plum-muted/30 dark:bg-[#1f141e]`}
+                className={`fixed inset-y-0 left-0 z-50 flex w-72 shrink-0 flex-col border-r border-taupe-border bg-cream p-5 transition-transform duration-300 ease-out lg:static lg:z-auto lg:min-h-screen lg:w-64 lg:translate-x-0 dark:border-plum-muted/30 dark:bg-[#1f141e] ${
+                    mobileOpen ? 'translate-x-0 shadow-2xl' : '-translate-x-full'
+                }`}
             >
-                {/* Memento Header */}
-                <div className="mb-5 hidden items-center justify-between lg:flex">
+                {/* Memento Header + Close Button on Mobile */}
+                <div className="mb-5 flex items-center justify-between">
                     <button
                         onClick={() => handleSelect('Journals')}
                         className="memento-logo text-3xl font-bold tracking-wide transition hover:scale-105"
                     >
                         Memento
                     </button>
-                    <button
-                        onClick={onToggleDarkMode}
-                        title="Toggle Dark Mode"
-                        className="rounded-full border border-taupe-border bg-card-cream px-2.5 py-1 text-xs font-bold text-plum transition hover:bg-teal/20 dark:border-plum-muted/40 dark:bg-[#2d1d2b] dark:text-cream"
-                    >
-                        {darkMode ? '☀️' : '🌙'}
-                    </button>
+                    <div className="flex items-center gap-2">
+                        <button
+                            onClick={onToggleDarkMode}
+                            title="Toggle Dark Mode"
+                            className="rounded-full border border-taupe-border bg-card-cream px-2.5 py-1 text-xs font-bold text-plum transition hover:bg-teal/20 dark:border-plum-muted/40 dark:bg-[#2d1d2b] dark:text-cream"
+                        >
+                            {darkMode ? '☀️' : '🌙'}
+                        </button>
+                        <button
+                            onClick={() => setMobileOpen(false)}
+                            aria-label="Close menu"
+                            className="rounded-full bg-card-cream px-2.5 py-1 text-xs font-bold text-plum lg:hidden dark:bg-[#2d1d2b] dark:text-cream"
+                        >
+                            ✕
+                        </button>
+                    </div>
                 </div>
 
                 {/* Plum Rounded Navigation Card */}
-                <div className="flex flex-1 flex-col justify-between rounded-3xl bg-plum p-5 text-cream shadow-md">
+                <div className="flex flex-1 flex-col justify-between overflow-y-auto rounded-3xl bg-plum p-5 text-cream shadow-md">
                     <nav className="space-y-3 pt-2">
                         {navItems.map((item) => {
                             const isActive = activeTab === item;
@@ -98,7 +131,10 @@ export default function Sidebar({
                     {/* Bottom User Pill */}
                     <div className="mt-8">
                         <button
-                            onClick={onOpenLogin}
+                            onClick={() => {
+                                setMobileOpen(false);
+                                onOpenLogin();
+                            }}
                             title="Switch Account or Log In"
                             className="flex w-full items-center justify-between rounded-full bg-cream px-3 py-2 text-left shadow transition hover:scale-[1.02] dark:bg-[#2d1d2b]"
                         >

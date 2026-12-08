@@ -150,7 +150,7 @@ export default function App() {
   return (
       <div className={darkMode ? 'dark' : ''}>
         <div className="flex min-h-screen flex-col bg-cream font-quicksand text-taupe transition-colors lg:h-screen lg:flex-row lg:overflow-hidden dark:bg-[#1b111a] dark:text-cream">
-          {/* Left Column: Sidebar */}
+          {/* Left Column / Mobile Slide-Out Drawer + Header Search */}
           <Sidebar
               activeTab={activeTab}
               setActiveTab={setActiveTab}
@@ -158,10 +158,12 @@ export default function App() {
               onOpenLogin={() => setIsLoginOpen(true)}
               darkMode={darkMode}
               onToggleDarkMode={() => setDarkMode(!darkMode)}
+              searchQuery={searchQuery}
+              setSearchQuery={setSearchQuery}
           />
 
-          {/* Center Main Content Area (scrolls independently) */}
-          <main className="min-w-0 flex-1 overflow-y-auto px-6 py-7 lg:px-8">
+          {/* Center Main Content Area (scrolls independently; pb-24 clears floating button on mobile) */}
+          <main className="min-w-0 flex-1 overflow-y-auto px-6 pt-5 pb-24 lg:px-8 lg:py-7">
             {activeTab === 'Journals' && (
                 <JournalFeed posts={filteredPosts} onToggleLike={toggleLike} />
             )}
