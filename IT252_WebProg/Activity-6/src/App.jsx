@@ -9,15 +9,15 @@ import LoginScreen from './components/LoginScreen';
 const INITIAL_POSTS = [
   {
     id: 1,
-    username: '@AltheaKiel',
+    username: '@Jazzmien',
     avatar:
-        'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+        'PFP3.jpg',
     timeAgo: '5 hrs ago',
     tag: '#Random',
     caption:
         'Golden hour bouquet delivery wrapped in warm paper—capturing cozy evening aesthetics for my Memento journal.',
     image:
-        'https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=800&q=80',
+        'Flowers.jpg',
     likes: '1.1k',
     comments: 125,
     reposts: 51,
@@ -25,15 +25,15 @@ const INITIAL_POSTS = [
   },
   {
     id: 2,
-    username: '@AltheaKiel',
+    username: '@nomienom',
     avatar:
-        'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+        'PFP10.jpg',
     timeAgo: '12 hrs ago',
     tag: '#Commission',
     caption:
         'Pastel lavender & white floral arrangement commissioned for a graduation shoot this weekend!',
     image:
-        'https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=800&q=80',
+        'Flowerrrr.jpg',
     likes: '2.3k',
     comments: 203,
     reposts: 100,
@@ -43,13 +43,13 @@ const INITIAL_POSTS = [
     id: 3,
     username: '@AltheaKiel',
     avatar:
-        'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+        'imanewastaken',
     timeAgo: '1 day ago',
     tag: '#Aquarium',
     caption:
         'Quiet afternoon watching jellyfish glow in the deep blue tanks—definitely one of my favorite photo walks.',
     image:
-        'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80',
+        'AquariumDate.jpg',
     likes: '980',
     comments: 64,
     reposts: 22,
