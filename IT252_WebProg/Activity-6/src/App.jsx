@@ -17,7 +17,7 @@ const INITIAL_POSTS = [
     caption:
         'Golden hour bouquet delivery wrapped in warm paper—capturing cozy evening aesthetics for my Memento journal.',
     image:
-        '/images/Flowers.jpg',
+        '/images/Flowers.jpg.jpg',
     likes: '1.1k',
     comments: 125,
     reposts: 51,
