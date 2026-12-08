@@ -10,14 +10,12 @@ const INITIAL_POSTS = [
   {
     id: 1,
     username: '@Jazzmien',
-    avatar:
-        '/images/PFP3.jpg',
+    avatar: '/images/PFP3.jpg',
     timeAgo: '5 hrs ago',
     tag: '#Random',
     caption:
         'Golden hour bouquet delivery wrapped in warm paper—capturing cozy evening aesthetics for my Memento journal.',
-    image:
-        '/images/Flowers.jpg',
+    image: '/images/Flowers.jpg',
     likes: '1.1k',
     comments: 125,
     reposts: 51,
@@ -26,14 +24,12 @@ const INITIAL_POSTS = [
   {
     id: 2,
     username: '@nomienom',
-    avatar:
-        '/images/PFP10.jpg',
+    avatar: '/images/PFP10.jpg',
     timeAgo: '12 hrs ago',
     tag: '#Commission',
     caption:
         'Pastel lavender & white floral arrangement commissioned for a graduation shoot this weekend!',
-    image:
-        '/images/Flowerrrr.jpg',
+    image: '/images/Flowerrrr.jpg',
     likes: '2.3k',
     comments: 203,
     reposts: 100,
@@ -42,14 +38,12 @@ const INITIAL_POSTS = [
   {
     id: 3,
     username: '@imanewastaken',
-    avatar:
-        '/images/PFP5',
+    avatar: '/images/PFP5.jpg',
     timeAgo: '1 day ago',
     tag: '#Aquarium',
     caption:
         'Quiet afternoon watching jellyfish glow in the deep blue tanks—definitely one of my favorite photo walks.',
-    image:
-        '/images/AquariumDate.jpg',
+    image: '/images/AquariumDate.jpg',
     likes: '980',
     comments: 64,
     reposts: 22,
@@ -61,27 +55,50 @@ const INITIAL_INQUIRIES = [
   {
     id: 1,
     username: '@flowerlover',
-    avatar:
-        '/images/PFP1.jpg',
+    avatar: '/images/PFP1.jpg',
     message: 'Your designing is so pretty! Can I buy a bouquet from u? xoxo',
   },
   {
     id: 2,
     username: '@bdaygirl',
-    avatar:
-        '/images/PFP2.jpg',
+    avatar: '/images/PFP2.jpg',
     message:
         'Hello! Can I ask you how you manage your time with commissioning..',
   },
   {
     id: 3,
     username: '@grad2026',
-    avatar:
-        '/images/PFP4.jpg',
+    avatar: '/images/PFP4.jpg',
     message:
         'Hii!! I was wondering if I can hire you as our photographer for my graduation..',
   },
 ];
+
+const ARCHIVE_MONTHS = {
+  'June 2026': [
+    '/images/archive-1.jpg',
+    '/images/archive-2.jpg',
+    '/images/archive-3.jpg',
+    '/images/archive-4.jpg',
+    '/images/archive-5.jpg',
+    '/images/archive-6.jpg',
+    '/images/archive-7.jpg',
+  ],
+  'July 2026': [
+    '/images/archive-8.jpg',
+    '/images/archive-9.jpg',
+    '/images/archive-10.jpg',
+    '/images/archive-11.jpg',
+    '/images/archive-12.jpg',
+    '/images/archive-13.jpg',
+    '/images/archive-14.jpg',
+  ],
+  'August 2026': [
+    '/images/archive-15.jpg',
+    '/images/beach.jpg',
+    '/images/picnic.jpg',
+  ],
+};
 
 export default function App() {
   const [activeTab, setActiveTab] = useState('Journals');
@@ -95,8 +112,7 @@ export default function App() {
     username: '@AltheaKiel',
     subtitle: 'She/ her  |  20',
     bio: '2nd Year  |  SoM   Final Fantasy Enthusiast',
-    avatar:
-        '/images/Althea.jpg',
+    avatar: '/images/Althea.jpg',
   });
 
   const [posts, setPosts] = useState(INITIAL_POSTS);
@@ -104,9 +120,7 @@ export default function App() {
 
   const [newTag, setNewTag] = useState('#Journal');
   const [newCaption, setNewCaption] = useState('');
-  const [newImage, setNewImage] = useState(
-      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80'
-  );
+  const [newImage, setNewImage] = useState('/images/beach.jpg');
 
   const toggleLike = (id) => {
     setPosts((prev) =>
@@ -181,24 +195,23 @@ export default function App() {
                 Timeline ▼
               </span>
                   <div className="grid gap-8 md:grid-cols-2">
-                    {['June 2026', 'July 2026', 'August 2026'].map((month) => (
+                    {Object.entries(ARCHIVE_MONTHS).map(([month, photos]) => (
                         <div key={month}>
                           <h2 className="mb-2 font-fredoka text-xl font-bold text-teal">
                             {month}
                           </h2>
                           <div className="grid grid-cols-3 border border-taupe-border">
                             {[0, 1, 2, 3, 4, 5, 6, 7, 8].map((slot) => {
-                              const imgPost = posts[slot % posts.length];
-                              const hasPhoto = slot < 7;
+                              const photoSrc = photos[slot];
                               return (
                                   <div
                                       key={slot}
                                       className="aspect-square border border-taupe-border/60 bg-cream dark:bg-[#2d1d2b]"
                                   >
-                                    {hasPhoto && (
+                                    {photoSrc && (
                                         <img
-                                            src={imgPost.image}
-                                            alt={month}
+                                            src={photoSrc}
+                                            alt={`${month} archive ${slot + 1}`}
                                             className="h-full w-full object-cover"
                                         />
                                     )}
@@ -326,7 +339,7 @@ export default function App() {
                         type="text"
                         value={newImage}
                         onChange={(e) => setNewImage(e.target.value)}
-                        placeholder="Image URL"
+                        placeholder="/images/filename.jpg"
                         className="w-full rounded-xl border border-taupe-border bg-card-cream px-3 py-2 text-xs text-plum-dark dark:bg-[#2d1d2b] dark:text-cream"
                     />
                     <button

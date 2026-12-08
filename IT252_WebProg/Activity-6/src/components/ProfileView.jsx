@@ -1,5 +1,40 @@
 import { useState } from 'react';
 
+const PROFILE_GALLERY = {
+    Posts: [
+        { id: 'p1', src: '/images/post1.jpg', alt: 'Journal post 1' },
+        { id: 'p2', src: '/images/post2.jpg', alt: 'Journal post 2' },
+        { id: 'p3', src: '/images/GradPic.jpg', alt: 'Graduation shoot' },
+        { id: 'p4', src: '/images/GradPic2.jpg', alt: 'Graduation portrait' },
+        { id: 'p5', src: '/images/picnic.jpg', alt: 'Afternoon picnic' },
+        { id: 'p6', src: '/images/museum.jpg', alt: 'Museum visit' },
+    ],
+    Works: [
+        { id: 'w1', src: '/images/Photogpraph.jpg', alt: 'Photography work' },
+        { id: 'w2', src: '/images/blue1.jpg', alt: 'Blue aesthetic study 1' },
+        { id: 'w3', src: '/images/blue2.jpg', alt: 'Blue aesthetic study 2' },
+        { id: 'w4', src: '/images/blue3.jpg', alt: 'Blue aesthetic study 3' },
+        { id: 'w5', src: '/images/fall.jpg', alt: 'Autumn palette' },
+        { id: 'w6', src: '/images/china.jpg', alt: 'Travel photography' },
+    ],
+    Likes: [
+        { id: 'l1', src: '/images/miffy.jpg', alt: 'Miffy aesthetic' },
+        { id: 'l2', src: '/images/meimei.jpg', alt: 'Cute moment' },
+        { id: 'l3', src: '/images/proposal.jpg', alt: 'Floral arrangement' },
+    ],
+    Tagged: [
+        { id: 't1', src: '/images/beach.jpg', alt: 'Beach trip' },
+        { id: 't2', src: '/images/AquariumDate.jpg', alt: 'Aquarium date' },
+    ],
+    Saved: [
+        { id: 's1', src: '/images/Flowers.jpg', alt: 'Saved bouquet inspo' },
+        { id: 's2', src: '/images/Flowerrrr.jpg', alt: 'Saved pastel bouquet' },
+    ],
+    Replies: [
+        { id: 'r1', src: '/images/IDK.jpg', alt: 'Reply attachment' },
+    ],
+};
+
 export default function ProfileView({ profile, setProfile, posts }) {
     const [profileTab, setProfileTab] = useState('Posts');
     const [isEditing, setIsEditing] = useState(false);
@@ -11,6 +46,20 @@ export default function ProfileView({ profile, setProfile, posts }) {
     const [avatarInput, setAvatarInput] = useState(profile.avatar);
 
     const tabs = ['Posts', 'Works', 'Likes', 'Tagged', 'Saved', 'Replies'];
+
+    // Include any newly created posts authored by the current profile user at the top of Posts
+    const userCreatedPosts = posts
+        .filter((post) => post.username === profile.username)
+        .map((post) => ({
+            id: post.id,
+            src: post.image,
+            alt: post.caption,
+        }));
+
+    const currentPhotos =
+        profileTab === 'Posts'
+            ? [...userCreatedPosts, ...PROFILE_GALLERY.Posts]
+            : PROFILE_GALLERY[profileTab] || [];
 
     const openEditor = () => {
         setNameInput(profile.name);
@@ -114,14 +163,14 @@ export default function ProfileView({ profile, setProfile, posts }) {
 
             {/* 3-Column Photo Grid */}
             <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-3">
-                {posts.map((post) => (
+                {currentPhotos.map((photo) => (
                     <div
-                        key={post.id}
+                        key={photo.id}
                         className="aspect-[3/4] overflow-hidden rounded-2xl shadow-sm"
                     >
                         <img
-                            src={post.image}
-                            alt={post.caption}
+                            src={photo.src}
+                            alt={photo.alt}
                             className="h-full w-full object-cover transition duration-300 hover:scale-105"
                         />
                     </div>
