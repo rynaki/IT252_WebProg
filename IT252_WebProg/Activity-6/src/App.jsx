@@ -11,13 +11,13 @@ const INITIAL_POSTS = [
     id: 1,
     username: '@Jazzmien',
     avatar:
-        'PFP3.jpg',
+        '/images/PFP3.jpg',
     timeAgo: '5 hrs ago',
     tag: '#Random',
     caption:
         'Golden hour bouquet delivery wrapped in warm paper—capturing cozy evening aesthetics for my Memento journal.',
     image:
-        'Flowers.jpg',
+        '/images/Flowers.jpg',
     likes: '1.1k',
     comments: 125,
     reposts: 51,
@@ -27,13 +27,13 @@ const INITIAL_POSTS = [
     id: 2,
     username: '@nomienom',
     avatar:
-        'PFP10.jpg',
+        '/images/PFP10.jpg',
     timeAgo: '12 hrs ago',
     tag: '#Commission',
     caption:
         'Pastel lavender & white floral arrangement commissioned for a graduation shoot this weekend!',
     image:
-        'Flowerrrr.jpg',
+        '/images/Flowerrrr.jpg',
     likes: '2.3k',
     comments: 203,
     reposts: 100,
@@ -41,15 +41,15 @@ const INITIAL_POSTS = [
   },
   {
     id: 3,
-    username: '@AltheaKiel',
+    username: '@imanewastaken',
     avatar:
-        'imanewastaken',
+        '/images/PFP5',
     timeAgo: '1 day ago',
     tag: '#Aquarium',
     caption:
         'Quiet afternoon watching jellyfish glow in the deep blue tanks—definitely one of my favorite photo walks.',
     image:
-        'AquariumDate.jpg',
+        '/images/AquariumDate.jpg',
     likes: '980',
     comments: 64,
     reposts: 22,
@@ -62,14 +62,14 @@ const INITIAL_INQUIRIES = [
     id: 1,
     username: '@flowerlover',
     avatar:
-        'https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80',
+        '/images/PFP1.jpg',
     message: 'Your designing is so pretty! Can I buy a bouquet from u? xoxo',
   },
   {
     id: 2,
     username: '@bdaygirl',
     avatar:
-        'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=200&q=80',
+        '/images/PFP2.jpg',
     message:
         'Hello! Can I ask you how you manage your time with commissioning..',
   },
@@ -77,7 +77,7 @@ const INITIAL_INQUIRIES = [
     id: 3,
     username: '@grad2026',
     avatar:
-        'https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=200&q=80',
+        '/images/PFP4.jpg',
     message:
         'Hii!! I was wondering if I can hire you as our photographer for my graduation..',
   },
@@ -96,7 +96,7 @@ export default function App() {
     subtitle: 'She/ her  |  20',
     bio: '2nd Year  |  SoM   Final Fantasy Enthusiast',
     avatar:
-        'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80',
+        '/images/Althea.jpg',
   });
 
   const [posts, setPosts] = useState(INITIAL_POSTS);
