@@ -1,1 +1,27 @@
 @import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-cream: #fdf3e2;
+    --color-plum: #8b3a60;
+    --color-plum-dark: #742e4f;
+    --color-plum-muted: #b78299;
+    --color-teal: #74b3b0;
+    --color-card-cream: #efe4d2;
+    --color-taupe: #9a8a78;
+    --color-taupe-border: #c8b9a6;
+
+    --font-fredoka: "Fredoka", sans-serif;
+    --font-quicksand: "Quicksand", sans-serif;
+}
+
+.memento-logo {
+    font-family: var(--font-fredoka);
+    color: #74b3b0;
+    text-shadow:
+            0 3px 0 #8b3a60,
+            -1.5px -1.5px 0 #8b3a60,
+            1.5px -1.5px 0 #8b3a60,
+            -1.5px 1.5px 0 #8b3a60,
+            1.5px 1.5px 0 #8b3a60;
+}
