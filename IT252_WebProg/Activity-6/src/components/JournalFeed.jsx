@@ -4,38 +4,32 @@ const COLLECTIONS = [
     {
         id: 1,
         title: 'Beach Photoshoots',
-        image:
-            'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80',
+        image: '/images/beach.jpg',
     },
     {
         id: 2,
         title: 'Chinese Photoshoots',
-        image:
-            'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=80',
+        image: '/images/china.jpg',
     },
     {
         id: 3,
         title: 'Graduation Photos',
-        image:
-            'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=80',
+        image: '/images/GradPic.jpg',
     },
     {
         id: 4,
         title: 'Bouquets',
-        image:
-            'https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=600&q=80',
+        image: '/images/Flowers.jpg',
     },
     {
         id: 5,
         title: 'Museum Photoshoot',
-        image:
-            'https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=600&q=80',
+        image: '/images/museum.jpg',
     },
     {
         id: 6,
         title: 'Aquarium Photos',
-        image:
-            'https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=600&q=80',
+        image: '/images/AquariumDate.jpg',
     },
 ];
 
