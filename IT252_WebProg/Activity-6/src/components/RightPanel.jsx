@@ -10,7 +10,7 @@ export default function RightPanel({
     ];
 
     return (
-        <aside className="flex w-full shrink-0 flex-col justify-between border-t border-taupe-border bg-cream p-5 xl:min-h-screen xl:w-72 xl:border-t-0 xl:border-l dark:border-plum-muted/30 dark:bg-[#1f141e]">
+        <aside className="flex w-full shrink-0 flex-col justify-between border-t border-taupe-border bg-cream p-5 lg:h-screen lg:w-72 lg:border-t-0 lg:border-l dark:border-plum-muted/30 dark:bg-[#1f141e]">
             <div className="space-y-6">
                 {/* Plum Search Pill */}
                 <div className="relative">

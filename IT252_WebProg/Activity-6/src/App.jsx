@@ -149,7 +149,7 @@ export default function App() {
 
   return (
       <div className={darkMode ? 'dark' : ''}>
-        <div className="flex min-h-screen flex-col bg-cream font-quicksand text-taupe transition-colors lg:flex-row dark:bg-[#1b111a] dark:text-cream">
+        <div className="flex min-h-screen flex-col bg-cream font-quicksand text-taupe transition-colors lg:h-screen lg:flex-row lg:overflow-hidden dark:bg-[#1b111a] dark:text-cream">
           {/* Left Column: Sidebar */}
           <Sidebar
               activeTab={activeTab}
@@ -160,8 +160,8 @@ export default function App() {
               onToggleDarkMode={() => setDarkMode(!darkMode)}
           />
 
-          {/* Center Main Content Area */}
-          <main className="flex-1 px-6 py-7 lg:px-10">
+          {/* Center Main Content Area (scrolls independently) */}
+          <main className="min-w-0 flex-1 overflow-y-auto px-6 py-7 lg:px-8">
             {activeTab === 'Journals' && (
                 <JournalFeed posts={filteredPosts} onToggleLike={toggleLike} />
             )}
